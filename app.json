@@ -10,7 +10,11 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.gnof.Progresstracker"
+      "bundleIdentifier": "com.gnof.Progresstracker",
+      "appleTeamId": "45Z5389WUG",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
