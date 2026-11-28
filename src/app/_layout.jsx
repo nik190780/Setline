@@ -1,6 +1,6 @@
 import { ChakraPetch_600SemiBold, ChakraPetch_700Bold, useFonts } from "@expo-google-fonts/chakra-petch";
-import { ThemeProvider } from "@react-navigation/native";
-import { Stack } from "expo-router";
+import { ThemeProvider } from "expo-router/react-navigation";
+import { enableLegacyHeaderAppearance, Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { SQLiteProvider } from "expo-sqlite";
 import { StatusBar } from "expo-status-bar";
@@ -8,6 +8,9 @@ import { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { migrate } from "../db/schema";
 import { fonts, navigationTheme, useTheme } from "../theme";
+
+// Keep the opaque, theme-coloured headers on iOS 26+ (SDK 58 defaults them to transparent).
+enableLegacyHeaderAppearance();
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
