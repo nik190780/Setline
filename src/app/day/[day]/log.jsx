@@ -115,6 +115,7 @@ export default function ActiveWorkoutScreen() {
   }, [db]);
   useEffect(() => {
     if (done > 0 && !hintSeen) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-off flag flip when the first set is ticked
       setHintSeen(true);
       setSetting(db, "prefill_hint_seen", "1").catch(() => {});
     }

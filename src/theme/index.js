@@ -1,4 +1,4 @@
-import { DarkTheme, DefaultTheme } from "@react-navigation/native";
+import { DarkTheme, DefaultTheme } from "expo-router/react-navigation";
 import { useMemo } from "react";
 import { Platform, StyleSheet, useColorScheme, useWindowDimensions } from "react-native";
 import { palettes } from "./colors";
