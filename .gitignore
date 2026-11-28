@@ -1,0 +1,59 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# generated native folders
+/ios
+/android
+
+#impeccable 
+.impeccable/config.local.json
+
+# Other
+PRODUCT.md
+*.claude
+
+# Markdown stays local; the README is the only exception
+*.md
+!/README.md
+
+# Impeccable: share only the design tokens and settings
+.impeccable/*
+!.impeccable/design.json
+!.impeccable/config.json

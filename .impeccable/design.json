@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T05:06:03.127827+00:00",
+  "title": "Design System: Setline",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Graphite Ground",
+        "canonical": "#111316",
+        "tonalRamp": [
+          "#1C1E21",
+          "#33373D",
+          "#4E5560",
+          "#677284",
+          "#8791A0",
+          "#ABB1BA",
+          "#CDD0D5",
+          "#EFF0F1"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Steel Panel",
+        "canonical": "#1A1D21",
+        "tonalRamp": [
+          "#1D1E21",
+          "#34373D",
+          "#4E565F",
+          "#687383",
+          "#88929F",
+          "#ACB2B9",
+          "#CED1D4",
+          "#EFF0F1"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised Steel",
+        "canonical": "#24282D",
+        "tonalRamp": [
+          "#1D1E20",
+          "#34383C",
+          "#4F565E",
+          "#697482",
+          "#89939F",
+          "#ACB2B9",
+          "#CED1D4",
+          "#EFF0F1"
+        ]
+      },
+      "seam": {
+        "role": "neutral",
+        "displayName": "Seam",
+        "canonical": "#2E3338",
+        "tonalRamp": [
+          "#1D1F20",
+          "#34383C",
+          "#50575E",
+          "#6A7580",
+          "#8A949D",
+          "#ADB2B8",
+          "#CED1D4",
+          "#EFF0F0"
+        ]
+      },
+      "perf": {
+        "role": "neutral",
+        "displayName": "Perforation",
+        "canonical": "#0B0D0F",
+        "tonalRamp": [
+          "#1C1F21",
+          "#32383E",
+          "#4C5761",
+          "#647586",
+          "#8594A3",
+          "#AAB2BB",
+          "#CDD1D5",
+          "#EFF0F1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#F3F4F5",
+        "tonalRamp": [
+          "#1D1F20",
+          "#35383B",
+          "#50575D",
+          "#6B757F",
+          "#8B949D",
+          "#ADB3B8",
+          "#CFD1D4",
+          "#EFF0F0"
+        ]
+      },
+      "ink2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#A1A8B0",
+        "tonalRamp": [
+          "#1D1F20",
+          "#35383B",
+          "#51565D",
+          "#6C757F",
+          "#8C939C",
+          "#ADB2B8",
+          "#CFD1D4",
+          "#EFF0F0"
+        ]
+      },
+      "ink3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#858C93",
+        "tonalRamp": [
+          "#1E1F20",
+          "#36383A",
+          "#52575B",
+          "#6F757C",
+          "#8E949A",
+          "#AFB2B6",
+          "#CFD1D3",
+          "#EFF0F0"
+        ]
+      },
+      "line": {
+        "role": "primary",
+        "displayName": "Infrared",
+        "canonical": "#FF5A36",
+        "tonalRamp": [
+          "#2F140E",
+          "#5D2013",
+          "#9D2A11",
+          "#E52E06",
+          "#F55633",
+          "#ED8D78",
+          "#EDBFB5",
+          "#F7EBE8"
+        ]
+      },
+      "line-text": {
+        "role": "primary",
+        "displayName": "Infrared Text",
+        "canonical": "#FF6A49",
+        "tonalRamp": [
+          "#2F140E",
+          "#5D2013",
+          "#9D2A11",
+          "#E52E06",
+          "#F55633",
+          "#ED8D78",
+          "#EDBFB5",
+          "#F7EBE8"
+        ]
+      },
+      "on-line": {
+        "role": "primary",
+        "displayName": "On Infrared",
+        "canonical": "#111316",
+        "tonalRamp": [
+          "#1C1E21",
+          "#33373D",
+          "#4E5560",
+          "#677284",
+          "#8791A0",
+          "#ABB1BA",
+          "#CDD0D5",
+          "#EFF0F1"
+        ]
+      },
+      "cold": {
+        "role": "secondary",
+        "displayName": "Cold Blue",
+        "canonical": "#8FD3FF",
+        "tonalRamp": [
+          "#0E222F",
+          "#13405D",
+          "#11669D",
+          "#068DE5",
+          "#33A9F5",
+          "#78BFED",
+          "#B5D7ED",
+          "#E8F1F7"
+        ]
+      },
+      "cold-text": {
+        "role": "secondary",
+        "displayName": "Cold Text",
+        "canonical": "#8FD3FF",
+        "tonalRamp": [
+          "#0E222F",
+          "#13405D",
+          "#11669D",
+          "#068DE5",
+          "#33A9F5",
+          "#78BFED",
+          "#B5D7ED",
+          "#E8F1F7"
+        ]
+      },
+      "on-cold": {
+        "role": "secondary",
+        "displayName": "On Cold",
+        "canonical": "#0B1A24",
+        "tonalRamp": [
+          "#162027",
+          "#243C4C",
+          "#315E7C",
+          "#3A81B1",
+          "#609EC7",
+          "#94B9D1",
+          "#C2D4E0",
+          "#ECF0F4"
+        ]
+      },
+      "lit": {
+        "role": "neutral",
+        "displayName": "White Light",
+        "canonical": "#F3F4F5",
+        "tonalRamp": [
+          "#1D1F20",
+          "#35383B",
+          "#50575D",
+          "#6B757F",
+          "#8B949D",
+          "#ADB3B8",
+          "#CFD1D4",
+          "#EFF0F0"
+        ]
+      },
+      "on-lit": {
+        "role": "neutral",
+        "displayName": "On Light",
+        "canonical": "#111316",
+        "tonalRamp": [
+          "#1C1E21",
+          "#33373D",
+          "#4E5560",
+          "#677284",
+          "#8791A0",
+          "#ABB1BA",
+          "#CDD0D5",
+          "#EFF0F1"
+        ]
+      },
+      "record": {
+        "role": "tertiary",
+        "displayName": "Record Gold",
+        "canonical": "#FFCB47",
+        "tonalRamp": [
+          "#2F260E",
+          "#5D4813",
+          "#9D7511",
+          "#E5A606",
+          "#F5BE33",
+          "#EDCC78",
+          "#EDDDB5",
+          "#F7F3E8"
+        ]
+      },
+      "record-text": {
+        "role": "tertiary",
+        "displayName": "Record Text",
+        "canonical": "#FFCB47",
+        "tonalRamp": [
+          "#2F260E",
+          "#5D4813",
+          "#9D7511",
+          "#E5A606",
+          "#F5BE33",
+          "#EDCC78",
+          "#EDDDB5",
+          "#F7F3E8"
+        ]
+      },
+      "on-record": {
+        "role": "tertiary",
+        "displayName": "On Record",
+        "canonical": "#1A1404",
+        "tonalRamp": [
+          "#2B2412",
+          "#53451D",
+          "#8A6E23",
+          "#C79B23",
+          "#DBB44D",
+          "#DDC688",
+          "#E6DBBC",
+          "#F5F2EA"
+        ]
+      },
+      "danger": {
+        "role": "error",
+        "displayName": "Danger",
+        "canonical": "#FF6B78",
+        "tonalRamp": [
+          "#2F0E11",
+          "#5D1319",
+          "#9D111D",
+          "#E50619",
+          "#F53344",
+          "#ED7883",
+          "#EDB5BA",
+          "#F7E8EA"
+        ]
+      },
+      "light-ground": {
+        "role": "neutral",
+        "displayName": "Polished Concrete (light)",
+        "canonical": "#E4E5E2",
+        "tonalRamp": [
+          "#1F201E",
+          "#393A36",
+          "#585B53",
+          "#777B6F",
+          "#96998F",
+          "#B4B6AF",
+          "#D2D3D0",
+          "#F0F0EF"
+        ]
+      },
+      "light-panel": {
+        "role": "neutral",
+        "displayName": "Brushed Aluminium (light)",
+        "canonical": "#F7F7F5",
+        "tonalRamp": [
+          "#20201D",
+          "#3C3C34",
+          "#5E5E4F",
+          "#828269",
+          "#9F9F89",
+          "#B9B9AC",
+          "#D4D4CE",
+          "#F1F1EF"
+        ]
+      },
+      "light-raised": {
+        "role": "neutral",
+        "displayName": "Raised Steel (light)",
+        "canonical": "#EBECE9",
+        "tonalRamp": [
+          "#1F201D",
+          "#393B35",
+          "#585C52",
+          "#787D6D",
+          "#969B8D",
+          "#B4B7AE",
+          "#D2D3CF",
+          "#F0F0EF"
+        ]
+      },
+      "light-seam": {
+        "role": "neutral",
+        "displayName": "Seam (light)",
+        "canonical": "#D2D4D0",
+        "tonalRamp": [
+          "#1F1F1E",
+          "#383A36",
+          "#575A54",
+          "#757A70",
+          "#949890",
+          "#B2B5B0",
+          "#D1D2D0",
+          "#F0F0EF"
+        ]
+      },
+      "light-perf": {
+        "role": "neutral",
+        "displayName": "Perforation (light)",
+        "canonical": "#D8D9D5",
+        "tonalRamp": [
+          "#1F1F1E",
+          "#393A36",
+          "#585A53",
+          "#787B70",
+          "#96998F",
+          "#B4B5B0",
+          "#D2D3D0",
+          "#F0F0EF"
+        ]
+      },
+      "light-ink": {
+        "role": "neutral",
+        "displayName": "Ink (light)",
+        "canonical": "#141619",
+        "tonalRamp": [
+          "#1D1E20",
+          "#34373C",
+          "#4F555E",
+          "#697382",
+          "#89929F",
+          "#ACB1B9",
+          "#CED0D4",
+          "#EFF0F1"
+        ]
+      },
+      "light-ink2": {
+        "role": "neutral",
+        "displayName": "Ink 2 (light)",
+        "canonical": "#4A5057",
+        "tonalRamp": [
+          "#1D1E20",
+          "#35383B",
+          "#51565C",
+          "#6C757E",
+          "#8C939C",
+          "#AEB2B7",
+          "#CFD1D3",
+          "#EFF0F0"
+        ]
+      },
+      "light-ink3": {
+        "role": "neutral",
+        "displayName": "Ink 3 (light)",
+        "canonical": "#687077",
+        "tonalRamp": [
+          "#1D1F20",
+          "#36383B",
+          "#52575B",
+          "#6E767D",
+          "#8D949A",
+          "#AFB3B6",
+          "#CFD1D3",
+          "#EFF0F0"
+        ]
+      },
+      "light-line": {
+        "role": "primary",
+        "displayName": "Infrared (light)",
+        "canonical": "#D93C17",
+        "tonalRamp": [
+          "#2C1611",
+          "#56251A",
+          "#8F341E",
+          "#D03D1B",
+          "#E26346",
+          "#E19584",
+          "#E8C3BA",
+          "#F6ECEA"
+        ]
+      },
+      "light-line-text": {
+        "role": "primary",
+        "displayName": "Infrared Text (light)",
+        "canonical": "#B8320F",
+        "tonalRamp": [
+          "#2D1610",
+          "#582618",
+          "#92341B",
+          "#D43E16",
+          "#E66442",
+          "#E49681",
+          "#E9C3B9",
+          "#F6ECEA"
+        ]
+      },
+      "light-on-line": {
+        "role": "primary",
+        "displayName": "On Infrared (light)",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#1F1F1F",
+          "#383838",
+          "#575757",
+          "#757575",
+          "#949494",
+          "#B2B2B2",
+          "#D1D1D1",
+          "#F0F0F0"
+        ]
+      },
+      "light-cold": {
+        "role": "secondary",
+        "displayName": "Cold Blue (light)",
+        "canonical": "#1C6FA3",
+        "tonalRamp": [
+          "#13212A",
+          "#1E3E52",
+          "#256288",
+          "#2687C4",
+          "#4FA4D8",
+          "#89BCDC",
+          "#BDD6E5",
+          "#EBF1F5"
+        ]
+      },
+      "light-cold-text": {
+        "role": "secondary",
+        "displayName": "Cold Text (light)",
+        "canonical": "#1C6FA3",
+        "tonalRamp": [
+          "#13212A",
+          "#1E3E52",
+          "#256288",
+          "#2687C4",
+          "#4FA4D8",
+          "#89BCDC",
+          "#BDD6E5",
+          "#EBF1F5"
+        ]
+      },
+      "light-on-cold": {
+        "role": "secondary",
+        "displayName": "On Cold (light)",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#1F1F1F",
+          "#383838",
+          "#575757",
+          "#757575",
+          "#949494",
+          "#B2B2B2",
+          "#D1D1D1",
+          "#F0F0F0"
+        ]
+      },
+      "light-lit": {
+        "role": "neutral",
+        "displayName": "Graphite Light (light)",
+        "canonical": "#1B1E22",
+        "tonalRamp": [
+          "#1D1E21",
+          "#34373C",
+          "#4F565F",
+          "#687382",
+          "#89929F",
+          "#ACB2B9",
+          "#CED1D4",
+          "#EFF0F1"
+        ]
+      },
+      "light-on-lit": {
+        "role": "neutral",
+        "displayName": "On Light (light)",
+        "canonical": "#F7F7F5",
+        "tonalRamp": [
+          "#20201D",
+          "#3C3C34",
+          "#5E5E4F",
+          "#828269",
+          "#9F9F89",
+          "#B9B9AC",
+          "#D4D4CE",
+          "#F1F1EF"
+        ]
+      },
+      "light-record": {
+        "role": "tertiary",
+        "displayName": "Record Gold (light)",
+        "canonical": "#F2B630",
+        "tonalRamp": [
+          "#2D2410",
+          "#594517",
+          "#946E19",
+          "#D89B13",
+          "#E9B43F",
+          "#E6C67F",
+          "#EADBB8",
+          "#F6F2E9"
+        ]
+      },
+      "light-record-text": {
+        "role": "tertiary",
+        "displayName": "Record Text (light)",
+        "canonical": "#8A6100",
+        "tonalRamp": [
+          "#2F250E",
+          "#5D4713",
+          "#9D7311",
+          "#E5A306",
+          "#F5BB33",
+          "#EDCA78",
+          "#EDDDB5",
+          "#F7F3E8"
+        ]
+      },
+      "light-on-record": {
+        "role": "tertiary",
+        "displayName": "On Record (light)",
+        "canonical": "#1A1404",
+        "tonalRamp": [
+          "#2B2412",
+          "#53451D",
+          "#8A6E23",
+          "#C79B23",
+          "#DBB44D",
+          "#DDC688",
+          "#E6DBBC",
+          "#F5F2EA"
+        ]
+      },
+      "light-danger": {
+        "role": "error",
+        "displayName": "Danger (light)",
+        "canonical": "#C21F35",
+        "tonalRamp": [
+          "#2B1316",
+          "#531D24",
+          "#892432",
+          "#C6243A",
+          "#DA4E61",
+          "#DD8894",
+          "#E6BDC2",
+          "#F5EAEC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Uppercase day names on the lead plate and pushed-screen large titles (Chakra Petch)."
+      },
+      "numeral": {
+        "displayName": "Display Numeral",
+        "purpose": "Clocks, counts, volumes and records via Digits fixed-width cells, 14 to 36pt."
+      },
+      "headline": {
+        "displayName": "Large Title",
+        "purpose": "Tab-screen large titles."
+      },
+      "title": {
+        "displayName": "Section Title",
+        "purpose": "Section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Row text and exercise lines."
+      },
+      "secondary": {
+        "displayName": "Secondary",
+        "purpose": "Subtitles, meta lines, units (ink2)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Small labels and column heads."
+      },
+      "badge": {
+        "displayName": "Badge",
+        "purpose": "Badge text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-clock",
+        "value": "0 8px 18px rgba(0,0,0,0.28)",
+        "purpose": "The floating rest clock only (Android elevation 8)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "light-line",
+        "value": "240ms Easing.out(Easing.exp)",
+        "purpose": "Light track, tab-bar segment; 180 to 250ms range; instant under Reduce Motion."
+      },
+      {
+        "name": "segmented-thumb",
+        "value": "220ms Easing.out(Easing.exp)",
+        "purpose": "Segmented control thumb slide."
+      },
+      {
+        "name": "rest-drain",
+        "value": "260ms linear per tick",
+        "purpose": "Rest clock's cold track draining between ticks."
+      },
+      {
+        "name": "summary-sweep",
+        "value": "700ms Easing.out(Easing.exp)",
+        "purpose": "The summary plate's full sweep (gold when records were set)."
+      },
+      {
+        "name": "digit-roll",
+        "value": "FadeInDown 160ms",
+        "purpose": "A changed digit in Digits rolls in from above."
+      },
+      {
+        "name": "set-pop",
+        "value": "scale 1.14 over 90ms then 1 over 140ms",
+        "purpose": "Set tick on completion; skipped under Reduce Motion."
+      },
+      {
+        "name": "press",
+        "value": "opacity 0.86, scale 0.985",
+        "purpose": "Button pressed state."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "column",
+        "value": "680px"
+      },
+      {
+        "name": "wide-title",
+        "value": "inset > 24px (window wider than ~728pt)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Infrared fill: the one action on a screen.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">&#9654; Start workout</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid;font:700 16px -apple-system, 'SF Pro Text', system-ui, sans-serif;cursor:pointer;transition:opacity .12s,transform .12s}.ds-btn:active{opacity:.86;transform:scale(.985)}.ds-btn:focus-visible{outline:2px solid #FF5A36;outline-offset:2px}.ds-btn:disabled{opacity:.4}.ds-btn-primary{background:#FF5A36;border-color:#FF5A36;color:#111316}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Raised steel for non-primary actions.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Plan Tuesday</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid;font:700 16px -apple-system, 'SF Pro Text', system-ui, sans-serif;cursor:pointer;transition:opacity .12s,transform .12s}.ds-btn:active{opacity:.86;transform:scale(.985)}.ds-btn:focus-visible{outline:2px solid #FF5A36;outline-offset:2px}.ds-btn:disabled{opacity:.4}.ds-btn-secondary{background:#24282D;border-color:#24282D;color:#F3F4F5}.ds-btn-secondary:hover{background:#2E3338}"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Outlined red, destructive actions only.",
+      "html": "<button class=\"ds-btn ds-btn-danger\">Delete workout</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid;font:700 16px -apple-system, 'SF Pro Text', system-ui, sans-serif;cursor:pointer;transition:opacity .12s,transform .12s}.ds-btn:active{opacity:.86;transform:scale(.985)}.ds-btn:focus-visible{outline:2px solid #FF5A36;outline-offset:2px}.ds-btn:disabled{opacity:.4}.ds-btn-danger{background:transparent;border-color:#FF6B78;color:#FF6B78}"
+    },
+    {
+      "name": "Cold Button",
+      "kind": "button",
+      "refersTo": "button-cold",
+      "description": "Cold fill for rest-state actions.",
+      "html": "<button class=\"ds-btn ds-btn-cold\">Skip</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid;font:700 16px -apple-system, 'SF Pro Text', system-ui, sans-serif;cursor:pointer;transition:opacity .12s,transform .12s}.ds-btn:active{opacity:.86;transform:scale(.985)}.ds-btn:focus-visible{outline:2px solid #FF5A36;outline-offset:2px}.ds-btn:disabled{opacity:.4}.ds-btn-cold{background:#8FD3FF;border-color:#8FD3FF;color:#0B1A24}"
+    },
+    {
+      "name": "Badges",
+      "kind": "chip",
+      "refersTo": "badge-line",
+      "description": "Squared labels; record and lit tones are filled.",
+      "html": "<span class=\"ds-badge ds-b-line\">Today</span> <span class=\"ds-badge ds-b-rec\">&#9733; 2 PRs</span> <span class=\"ds-badge ds-b-lit\">&#10003; Complete</span>",
+      "css": ".ds-badge{display:inline-block;padding:3px 7px;border-radius:6px;font:800 12px -apple-system, 'SF Pro Text', system-ui, sans-serif;letter-spacing:.2px}.ds-b-line{background:#24282D;color:#FF6A49}.ds-b-rec{background:#FFCB47;color:#1A1404}.ds-b-lit{background:#F3F4F5;color:#111316}"
+    },
+    {
+      "name": "Seamed Group",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "One panel, rows split by 1pt seams.",
+      "html": "<div class=\"ds-group\"><div class=\"ds-row\"><span class=\"ds-code\">MON</span><span>Bench Press</span></div><div class=\"ds-row\"><span class=\"ds-code\">TUE</span><span class=\"ds-rest\">Rest</span></div></div>",
+      "css": ".ds-group{background:#1A1D21;border-radius:14px;overflow:hidden;width:320px}.ds-row{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;border-bottom:1px solid #2E3338;color:#F3F4F5;font:600 16px -apple-system, 'SF Pro Text', system-ui, sans-serif;cursor:pointer}.ds-row:last-child{border-bottom:0}.ds-row:hover{background:#24282D}.ds-code{width:56px;font:700 16px 'Chakra Petch', -apple-system, system-ui, sans-serif;letter-spacing:.5px;color:#A1A8B0}.ds-rest{color:#8FD3FF}"
+    },
+    {
+      "name": "Perforated Plate with Light Track",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "The lead plate: a 30pt perforated strip across the top, Chakra Petch day name on the solid plate, the forward-only light line.",
+      "html": "<div class=\"ds-perf\"><div class=\"ds-plate\"><div class=\"ds-day\">MONDAY</div><div class=\"ds-meta\">0 of 3 sets</div><div class=\"ds-track\"><div class=\"ds-lit\"></div></div></div></div>",
+      "css": ".ds-perf{width:320px;border-radius:14px;overflow:hidden;padding-top:30px;background-color:#1A1D21;background-image:radial-gradient(circle,#0B0D0F 1.35px,transparent 1.5px);background-size:9px 9px}.ds-plate{background:#1A1D21;padding:14px 18px 18px}.ds-day{font:700 38px/44px 'Chakra Petch', -apple-system, system-ui, sans-serif;letter-spacing:.5px;color:#F3F4F5}.ds-meta{font:600 15px -apple-system, 'SF Pro Text', system-ui, sans-serif;color:#A1A8B0;margin-top:4px}.ds-track{margin-top:16px;height:3px;border-radius:3px;background:#2E3338;overflow:hidden}.ds-lit{height:3px;width:30%;border-radius:3px;background:#FF5A36;transition:width .24s cubic-bezier(.16,1,.3,1)}.ds-perf:hover .ds-lit{width:66%}"
+    },
+    {
+      "name": "Stepper",
+      "kind": "input",
+      "refersTo": "stepper",
+      "description": "44pt raised well with minus, value, plus.",
+      "html": "<div class=\"ds-step\"><button>&minus;</button><input value=\"135\"><button>+</button></div>",
+      "css": ".ds-step{display:inline-flex;align-items:center;height:44px;width:150px;background:#24282D;border-radius:10px;border:1.5px solid transparent}.ds-step:focus-within{background:#111316}.ds-step button{width:30px;height:100%;background:none;border:0;color:#A1A8B0;font:700 15px -apple-system, 'SF Pro Text', system-ui, sans-serif;border-radius:9px;cursor:pointer}.ds-step button:hover{background:#2E3338}.ds-step input{flex:1;min-width:0;background:none;border:0;text-align:center;color:#F3F4F5;font:700 17px -apple-system, 'SF Pro Text', system-ui, sans-serif;font-variant-numeric:tabular-nums;caret-color:#FF5A36;outline:none}"
+    },
+    {
+      "name": "Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab-bar",
+      "description": "Three tabs; an infrared segment slides to the active one.",
+      "html": "<nav class=\"ds-tabs\"><span class=\"ds-light\"></span><a class=\"on\">Week</a><a>History</a><a>Progress</a></nav>",
+      "css": ".ds-tabs{position:relative;display:flex;width:330px;background:#111316;border-top:1px solid #2E3338;padding-top:8px}.ds-tabs a{flex:1;text-align:center;min-height:44px;line-height:44px;font:700 11px -apple-system, 'SF Pro Text', system-ui, sans-serif;letter-spacing:.2px;color:#858C93;cursor:pointer}.ds-tabs a.on{color:#F3F4F5}.ds-tabs a:hover{color:#F3F4F5}.ds-light{position:absolute;top:-1.5px;left:41px;width:28px;height:3px;border-radius:2px;background:#FF5A36;transition:left .24s cubic-bezier(.16,1,.3,1)}.ds-tabs:hover .ds-light{left:151px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Light Line",
+    "overview": "**Creative North Star: \"The Light Line\"**\n\nA training club after dark. Graphite ground, steel panels set with perforated edges, hairline seams between rows, and one crisp line of light that shows where you are and what's next. In light mode the same club is polished concrete with brushed-aluminium panels and graphite ink. The world is quiet and mineral so that colour can carry meaning: nothing is coloured for decoration.\n\nDensity is a gym-floor density: large touch targets (44pt minimum everywhere), one-handed logging, numbers big enough to read mid-set. Structure comes from tone and seams, not from boxes and shadows. The app runs the same design on iOS and Android, following iOS conventions (large titles, native pushed headers, SF Symbols).\n\nThe world refuses the fitness category's neon-on-black glow, gradient hero cards, and the grey-with-one-accent template.",
+    "keyCharacteristics": [
+      "Colour is semantic: infrared is action and now, cold blue is rest, white light is done, gold is records, red is danger.",
+      "One progress line of light recurs on every surface, and it only moves forward.",
+      "Chakra Petch for day names and display numerals; SF Pro for everything else.",
+      "Flat panels separated by hairline seams; the only shadow belongs to the floating rest clock.",
+      "Perforated steel only as a strip across the top of the one plate a screen leads with."
+    ],
+    "rules": [
+      {
+        "name": "The One Meaning Rule",
+        "body": "Each signal colour means one thing. Infrared never marks a rest; cold never marks an action; gold never decorates anything that is not a personal record; danger appears only where something can be destroyed or is invalid.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text Variant Rule",
+        "body": "Words in a signal colour use its `-text` token (`line-text`, `cold-text`, `record-text`), never the fill token, so they hold 4.5:1 on panels.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Cell Rule",
+        "body": "Chakra Petch digits are proportional, so live numerals render through `Digits`: each character in a fixed-width cell (0.67em; 0.32em for `: . ,`; 0.52em for `× / + -`), scaled with the system font scale up to 2x, a changed digit rolling in (160ms). Never set a ticking value as plain Chakra Petch text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Unit Reset Rule",
+        "body": "Units inside a numeral (\"3,480 lb\") drop back to SF Pro via `fonts.ui`, smaller and in ink2. Only the number is display type.",
+        "section": "typography"
+      },
+      {
+        "name": "The Uppercase Belongs to Days Rule",
+        "body": "Uppercase Chakra Petch is for day and month names. Nothing else is set in uppercase as a label above a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Text Line Totals Rule",
+        "body": "Totals live in text lines, never in big-number cards: the summary plate's subline, the calendar header summary, the Progress subtitle, the Day summary line, the exercise-history line. The one numeral line is the Week readout, an unboxed row of Chakra Petch numbers with SF Pro units split by 1pt vertical seams.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Shadow Rule",
+        "body": "Only the floating rest clock casts a shadow. Everything else sits on the ground.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Perforated Plate Rule",
+        "body": "Perforated steel (1.35pt dots on a 9pt grid, in `perf`) is a 30pt strip across the top of a solid plate, with no side or bottom band, and only on the one plate a screen leads with (Today on the Week tab, the finished-workout plate on the summary). All copy sits on the solid plate below the strip, never on dots.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flat Area Rule",
+        "body": "Chart areas are one flat tint of the line colour (7% opacity); depth is never faded in.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** give each signal colour exactly one meaning: infrared action and now, cold rest, white light done, gold records, red destruction.",
+      "**Do** use the `-text` variants for coloured words on panels.",
+      "**Do** render live numerals through Digits so they never jitter, and reset units to SF Pro.",
+      "**Do** group rows in one panel with 1pt seams.",
+      "**Do** write totals as text lines; the Week readout is the one unboxed numeral row.",
+      "**Do** cap content to the 680pt column and move pushed-screen titles into it on wide screens.",
+      "**Do** keep every touch target at 44pt or more.",
+      "**Do** respect Reduce Motion in every animation (tracks, thumbs, tab light, set pop)."
+    ],
+    "donts": [
+      "**Don't** put eyebrow labels above headings.",
+      "**Don't** put a one-sided coloured bar on a rounded box; state borders go all the way round.",
+      "**Don't** put totals in big-number stat cards, repeated or single.",
+      "**Don't** use gradients or glow.",
+      "**Don't** perforate more than the one lead plate on a screen, extend the dots down its sides, or put text on them.",
+      "**Don't** add shadows outside the floating rest clock.",
+      "**Don't** use the light track for anything but progress through time or work; the rest clock is its one draining form."
+    ]
+  }
+}
