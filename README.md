@@ -5,8 +5,8 @@
 **A fast, offline strength-training log for iOS and Android.**
 Plan your week once, log every set in seconds, and watch your lifts go up.
 
-![Expo SDK 54](https://img.shields.io/badge/Expo-SDK%2054-000020?logo=expo&logoColor=white)
-![React Native 0.81](https://img.shields.io/badge/React%20Native-0.81-20232A?logo=react&logoColor=61DAFB)
+![Expo SDK 58](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white)
+![React Native 0.88](https://img.shields.io/badge/React%20Native-0.88-20232A?logo=react&logoColor=61DAFB)
 ![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey)
 ![Offline first](https://img.shields.io/badge/data-on%20device%20only-FF5A36)
 ![Status](https://img.shields.io/badge/status-in%20development-8FD3FF)
@@ -28,6 +28,7 @@ Plan your week once, log every set in seconds, and watch your lifts go up.
 - [Screenshots](#screenshots)
 - [Tech stack](#tech-stack)
 - [Getting started](#getting-started)
+- [Building locally](#building-locally)
 - [Building with EAS](#building-with-eas)
 - [Project structure](#project-structure)
 - [Data and storage](#data-and-storage)
@@ -91,24 +92,24 @@ you lifted last time, and let the app work out your personal records.
 
 | Area | Technology |
 | --- | --- |
-| Framework | [Expo](https://expo.dev) SDK 54, React Native 0.81 (New Architecture), React 19.1 |
-| Navigation | [Expo Router](https://docs.expo.dev/router/introduction/) 6 with typed routes |
+| Framework | [Expo](https://expo.dev) SDK 58, React Native 0.88 (New Architecture, Hermes), React 19.3 |
+| Navigation | [Expo Router](https://docs.expo.dev/router/introduction/) 58 with typed routes |
 | Storage | [expo-sqlite](https://docs.expo.dev/versions/latest/sdk/sqlite/) with versioned, non-destructive migrations |
-| Animation & gestures | React Native Reanimated 4, React Native Gesture Handler |
+| Animation & gestures | React Native Reanimated 4, React Native Gesture Handler 3 |
 | Charts & graphics | react-native-svg (custom line chart, calendar and perforated panels) |
 | Icons & type | SF Symbols via expo-symbols (Ionicons fallback), Chakra Petch via @expo-google-fonts |
 | Compiler | React Compiler (enabled through Expo experiments) |
-| Builds | [EAS Build](https://docs.expo.dev/build/introduction/) |
+| Builds | Local Xcode and Gradle builds, or [EAS Build](https://docs.expo.dev/build/introduction/) |
 
 ## Getting started
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org) 20 LTS or newer, and npm
+- [Node.js](https://nodejs.org) 22.13+, 24.3+ or 26+ (even-numbered releases only), and npm
 - One of the following to run the app:
-  - [Expo Go](https://expo.dev/go) on a phone, or
-  - Xcode with an iOS Simulator (macOS), or
-  - Android Studio with an Android emulator
+  - Xcode 27 or newer with an iOS Simulator (macOS), or
+  - Android Studio with an Android emulator, or
+  - [Expo Go](https://expo.dev/go) for SDK 58 on a phone, once it's available in the app stores
 
 ### Install and run
 
@@ -129,6 +130,38 @@ Then press **`i`** for the iOS Simulator, **`a`** for an Android emulator, or sc
 | `npm run ios` | Build and run the native iOS app (`expo run:ios`) |
 | `npm run android` | Build and run the native Android app (`expo run:android`) |
 | `npm run lint` | Lint the project with ESLint (`expo lint`) |
+
+## Building locally
+
+Release builds can be made on your own machine without Expo's cloud. The native `ios/` and `android/`
+folders are generated (and gitignored), so create them first:
+
+```bash
+npx expo prebuild
+```
+
+### iOS (install on your iPhone)
+
+Requires a paid Apple Developer account; a free account's builds expire after 7 days.
+
+1. Set your team ID as `ios.appleTeamId` in [`app.json`](app.json).
+2. Connect the iPhone, turn on **Developer Mode** (Settings → Privacy & Security), and select it once
+   as the run destination in Xcode (`open ios/Setline.xcworkspace`) so it's registered to your account.
+3. Build and install:
+
+```bash
+npx expo run:ios --device --configuration Release
+```
+
+### Android (installable APK)
+
+```bash
+cd android
+./gradlew assembleRelease
+```
+
+The APK is written to `android/app/build/outputs/apk/release/app-release.apk`. It's signed with the debug
+keystore, which is fine for sharing with testers but not for Google Play.
 
 ## Building with EAS
 
