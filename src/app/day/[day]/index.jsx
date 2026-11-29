@@ -9,6 +9,7 @@ import Button from "../../../components/ui/Button";
 import Card from "../../../components/ui/Card";
 import EmptyState from "../../../components/ui/EmptyState";
 import Icon from "../../../components/ui/Icon";
+import SwipeReveal from "../../../components/ui/SwipeReveal";
 import IconButton from "../../../components/ui/IconButton";
 import { DAYS, formatDate, formatDateInline, parseDayParam } from "../../../constants/days";
 import {
@@ -42,11 +43,13 @@ function ExerciseRow({ exercise, index, isLast, onEdit, onDelete, onHistory }) {
       ref={swipeRef}
       friction={2}
       rightThreshold={40}
-      renderRightActions={() => (
-        <Pressable style={styles.deleteAction} onPress={confirmDelete} accessibilityRole="button" accessibilityLabel={`Remove ${exercise.name}`}>
-          <Icon name="trash" size={18} color="#FFFFFF" />
-          <Text style={styles.deleteText}>Remove</Text>
-        </Pressable>
+      renderRightActions={(progress) => (
+        <SwipeReveal progress={progress}>
+          <Pressable style={styles.deleteAction} onPress={confirmDelete} accessibilityRole="button" accessibilityLabel={`Remove ${exercise.name}`}>
+            <Icon name="trash" size={18} color="#FFFFFF" />
+            <Text style={styles.deleteText}>Remove</Text>
+          </Pressable>
+        </SwipeReveal>
       )}
     >
       <Pressable

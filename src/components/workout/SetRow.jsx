@@ -13,6 +13,7 @@ import { formatWeight, parseRepsInput, parseWeightInput } from "../../lib/stats"
 import { fonts, makeStyles, useTheme } from "../../theme";
 import Icon from "../ui/Icon";
 import Stepper from "../ui/Stepper";
+import SwipeReveal from "../ui/SwipeReveal";
 
 export const WEIGHT_STEP = 5;
 
@@ -76,19 +77,21 @@ export default function SetRow({ set, index, previous, canRemove, focused, onCha
       friction={2}
       rightThreshold={40}
       enabled={canRemove}
-      renderRightActions={() => (
-        <Pressable
-          style={styles.deleteAction}
-          accessibilityRole="button"
-          accessibilityLabel={`Remove set ${index + 1}`}
-          onPress={() => {
-            haptics.light();
-            swipeRef.current?.close();
-            onRemove();
-          }}
-        >
-          <Icon name="trash" size={18} color={colors.onLine} />
-        </Pressable>
+      renderRightActions={(progress) => (
+        <SwipeReveal progress={progress}>
+          <Pressable
+            style={styles.deleteAction}
+            accessibilityRole="button"
+            accessibilityLabel={`Remove set ${index + 1}`}
+            onPress={() => {
+              haptics.light();
+              swipeRef.current?.close();
+              onRemove();
+            }}
+          >
+            <Icon name="trash" size={18} color={colors.onLine} />
+          </Pressable>
+        </SwipeReveal>
       )}
     >
       <View style={[styles.row, focused && styles.rowFocused]}>

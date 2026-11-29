@@ -8,7 +8,7 @@ import Icon from "./Icon";
 const SEGMENT = 28; // width of the light segment above the active tab
 
 // Standard three-tab bar; the world adds one thing: a line of light that slides to the active tab.
-export default function TabBar({ state, descriptors, navigation, insets }) {
+export default function TabBar({ state, descriptors, emitter, navigateToTab, insets }) {
   const styles = useStyles();
   const { colors } = useTheme();
   const reduce = useReducedMotion();
@@ -36,17 +36,17 @@ export default function TabBar({ state, descriptors, navigation, insets }) {
         const focused = state.index === i;
         const color = focused ? colors.ink : colors.ink3;
         const onPress = () => {
-          const event = navigation.emit({ type: "tabPress", target: route.key, canPreventDefault: true });
+          const event = emitter.emit({ type: "tabPress", target: route.key, canPreventDefault: true });
           if (!focused && !event.defaultPrevented) {
             haptics.selection();
-            navigation.navigate(route.name, route.params);
+            navigateToTab(route.key);
           }
         };
         return (
           <Pressable
             key={route.key}
             onPress={onPress}
-            onLongPress={() => navigation.emit({ type: "tabLongPress", target: route.key })}
+            onLongPress={() => emitter.emit({ type: "tabLongPress", target: route.key })}
             accessibilityRole="tab"
             accessibilityState={{ selected: focused }}
             accessibilityLabel={options.title}
